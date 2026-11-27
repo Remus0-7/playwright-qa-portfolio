@@ -61,7 +61,7 @@ playwright-qa-portfolio/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/playwright-qa-portfolio.git
+   git clone https://github.com/Remus0-7/playwright-qa-portfolio.git
    cd playwright-qa-portfolio
    ```
 
